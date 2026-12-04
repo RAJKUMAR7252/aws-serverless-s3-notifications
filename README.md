@@ -1,0 +1,1 @@
+# aws-serverless-s3-notifications
